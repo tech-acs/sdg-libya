@@ -1,0 +1,43 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2008,A,0,Data based on the ITU DataHub,IT_NET_BBND,434,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.7416
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,434,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.98953
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,434,None,PER_100_POP,2025-03-03T00:00:00,2022,,1.12037
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,434,None,PER_100_POP,2025-03-03T00:00:00,2022,,1.10354
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,434,None,PER_100_POP,2025-03-03T00:00:00,2022,,1.08912
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,434,None,PER_100_POP,2025-03-03T00:00:00,2022,,1.02623
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,434,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.97709
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,434,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.93389
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,434,None,PER_100_POP,2025-03-03T00:00:00,2022,,2.547
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,434,None,PER_100_POP,2025-03-03T00:00:00,2022,,4.71896
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,434,None,PER_100_POP,2025-03-03T00:00:00,2022,,4.57486
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,434,None,PER_100_POP,2025-03-03T00:00:00,2022,,4.7123
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,434,None,PER_100_POP,2025-03-03T00:00:00,2022,,4.653
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,434,None,PER_100_POP,2025-03-03T00:00:00,2022,,4.51841
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,434,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2022,,1.50781
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,434,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2022,,1.93138
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,434,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2022,,1.03617
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,434,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2022,,2.58703
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,434,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.00302
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,434,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.0
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,434,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.0
+2008,A,0,General Authority for Communications and informatics,IT_NET_BBNDN,434,None,NUMBER,2025-03-24T00:00:00,2022,Drop due to abandonment of the landline.,46242.0
+2009,A,0,General Authority for Communications and informatics,IT_NET_BBNDN,434,None,NUMBER,2025-03-24T00:00:00,2022,Drop due to abandonment of the landline.,63000.0
+2010,A,0,General Authority for Communications and informatics,IT_NET_BBNDN,434,None,NUMBER,2025-03-24T00:00:00,2022,Drop due to abandonment of the landline.,72800.0
+2011,A,0,General Authority for Communications and informatics,IT_NET_BBNDN,434,None,NUMBER,2025-03-24T00:00:00,2022,Drop due to abandonment of the landline.,70000.0
+2012,A,0,General Authority for Communications and informatics,IT_NET_BBNDN,434,None,NUMBER,2025-03-24T00:00:00,2022,Drop due to abandonment of the landline.,67300.0
+2013,A,0,General Authority for Communications and informatics,IT_NET_BBNDN,434,None,NUMBER,2025-03-24T00:00:00,2022,Drop due to abandonment of the landline.,64700.0
+2014,A,0,General Authority for Communications and informatics,IT_NET_BBNDN,434,None,NUMBER,2025-03-24T00:00:00,2022,Drop due to abandonment of the landline.,62800.0
+2015,A,0,General Authority for Communications and informatics,IT_NET_BBNDN,434,None,NUMBER,2025-03-24T00:00:00,2022,Drop due to abandonment of the landline.,61000.0
+2016,A,0,General Authority for Communications and informatics,IT_NET_BBNDN,434,None,NUMBER,2025-03-24T00:00:00,2022,Drop due to abandonment of the landline.,168920.0
+2017,A,0,General Authority for Communications and informatics,IT_NET_BBNDN,434,None,NUMBER,2025-03-24T00:00:00,2022,Drop due to abandonment of the landline.,318000.0
+2019,A,0,General Authority for Communications and informatics,IT_NET_BBNDN,434,None,NUMBER,2025-03-24T00:00:00,2022,Drop due to abandonment of the landline.,318000.0
+2020,A,0,General Authority for Communications and informatics,IT_NET_BBNDN,434,None,NUMBER,2025-03-24T00:00:00,2022,Drop due to abandonment of the landline.,332000.0
+2021,A,0,General Authority for Communications and informatics,IT_NET_BBNDN,434,None,NUMBER,2025-03-24T00:00:00,2022,Drop due to abandonment of the landline.,332000.0
+2022,A,0,General Authority for Communications and informatics,IT_NET_BBNDN,434,None,NUMBER,2025-03-24T00:00:00,2022,Drop due to abandonment of the landline.,326401.0
+2016,A,0,General Authority for Communications and informatics,IT_NET_BBNDN,434,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2022,,100000.0
+2022,A,0,General Authority for Communications and informatics,IT_NET_BBNDN,434,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2022,,139519.0
+2016,A,0,General Authority for Communications and informatics,IT_NET_BBNDN,434,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2022,,68720.0
+2022,A,0,General Authority for Communications and informatics,IT_NET_BBNDN,434,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2022,,186882.0
+2016,A,0,General Authority for Communications and informatics,IT_NET_BBNDN,434,IS_GE10M,NUMBER,2025-03-24T00:00:00,2022,unavailable,200.0
+2021,A,0,General Authority for Communications and informatics,IT_NET_BBNDN,434,IS_GE10M,NUMBER,2025-03-24T00:00:00,2022,unavailable,0.0
+2022,A,0,General Authority for Communications and informatics,IT_NET_BBNDN,434,IS_GE10M,NUMBER,2025-03-24T00:00:00,2022,unavailable,0.0

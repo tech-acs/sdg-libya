@@ -1,0 +1,37 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2019,A,6,Gross disbursements. Data gaps linked to providers reporting grants to the OECD DAC (Creditor Reporting System) but not to TOSSD have been estimated (i.e. for Luxembourg 2020-2022 and the World Bank).,"TOSSD database, see www.tossd.online",DC_OSSD_GRT,434,USD,2025-03-12T00:00:00,2023,303.88493
+2020,A,6,Gross disbursements. Data gaps linked to providers reporting grants to the OECD DAC (Creditor Reporting System) but not to TOSSD have been estimated (i.e. for Luxembourg 2020-2022 and the World Bank).,"TOSSD database, see www.tossd.online",DC_OSSD_GRT,434,USD,2025-03-12T00:00:00,2023,359.00336
+2021,A,6,Gross disbursements. Data gaps linked to providers reporting grants to the OECD DAC (Creditor Reporting System) but not to TOSSD have been estimated (i.e. for Luxembourg 2020-2022 and the World Bank).,"TOSSD database, see www.tossd.online",DC_OSSD_GRT,434,USD,2025-03-12T00:00:00,2023,395.81391
+2022,A,6,Gross disbursements. Data gaps linked to providers reporting grants to the OECD DAC (Creditor Reporting System) but not to TOSSD have been estimated (i.e. for Luxembourg 2020-2022 and the World Bank).,"TOSSD database, see www.tossd.online",DC_OSSD_GRT,434,USD,2025-03-12T00:00:00,2023,305.98186
+2023,A,6,Gross disbursements. Data gaps linked to providers reporting grants to the OECD DAC (Creditor Reporting System) but not to TOSSD have been estimated (i.e. for Luxembourg 2020-2022 and the World Bank).,"TOSSD database, see www.tossd.online",DC_OSSD_GRT,434,USD,2025-03-12T00:00:00,2023,332.07055
+2023,A,6,"Measured on a commitment basis. Data gaps linked to providers reporting mobilised private finance to the OECD DAC (Creditor Reporting System) but not to TOSSD have been estimated (i.e. for Luxembourg, the European Bank for Reconstruction and Development and the World Bank).","TOSSD database, see www.tossd.online",DC_OSSD_MPF,434,USD,2025-03-12T00:00:00,2023,0.03265
+2019,A,6,Gross disbursements. Data gaps linked to providers reporting official concessional loans to the OECD DAC (Creditor Reporting System) but not to TOSSD have been estimated (i.e. for the World Bank).,"TOSSD database, see www.tossd.online",DC_OSSD_OFFNL,434,USD,2025-03-12T00:00:00,2022,0.0
+2020,A,6,Gross disbursements. Data gaps linked to providers reporting official concessional loans to the OECD DAC (Creditor Reporting System) but not to TOSSD have been estimated (i.e. for the World Bank).,"TOSSD database, see www.tossd.online",DC_OSSD_OFFNL,434,USD,2025-03-12T00:00:00,2022,0.0
+2021,A,6,Gross disbursements. Data gaps linked to providers reporting official concessional loans to the OECD DAC (Creditor Reporting System) but not to TOSSD have been estimated (i.e. for the World Bank).,"TOSSD database, see www.tossd.online",DC_OSSD_OFFNL,434,USD,2025-03-12T00:00:00,2022,5.48554
+2022,A,6,Gross disbursements. Data gaps linked to providers reporting official concessional loans to the OECD DAC (Creditor Reporting System) but not to TOSSD have been estimated (i.e. for the World Bank).,"TOSSD database, see www.tossd.online",DC_OSSD_OFFNL,434,USD,2025-03-12T00:00:00,2022,0.0
+2019,A,6,Gross disbursements.,"TOSSD database, see www.tossd.online",DC_OSSD_PRVGRT,434,USD,2025-03-12T00:00:00,2022,1.11944
+2020,A,6,Gross disbursements.,"TOSSD database, see www.tossd.online",DC_OSSD_PRVGRT,434,USD,2025-03-12T00:00:00,2022,0.12633
+2022,A,6,Gross disbursements.,"TOSSD database, see www.tossd.online",DC_OSSD_PRVGRT,434,USD,2025-03-12T00:00:00,2022,0.03373
+1990,A,6,,UNCTAD,GF_FRN_FDI,434,USD,2025-03-27T00:00:00,2013,158.911
+1991,A,6,,UNCTAD,GF_FRN_FDI,434,USD,2025-03-27T00:00:00,2013,91.9038
+1992,A,6,,UNCTAD,GF_FRN_FDI,434,USD,2025-03-27T00:00:00,2013,99.0931
+1993,A,6,,UNCTAD,GF_FRN_FDI,434,USD,2025-03-27T00:00:00,2013,58.1529
+1994,A,6,,UNCTAD,GF_FRN_FDI,434,USD,2025-03-27T00:00:00,2013,-72.6243
+1995,A,6,,UNCTAD,GF_FRN_FDI,434,USD,2025-03-27T00:00:00,2013,-88.4861
+1996,A,6,,UNCTAD,GF_FRN_FDI,434,USD,2025-03-27T00:00:00,2013,-111.722
+1997,A,6,,UNCTAD,GF_FRN_FDI,434,USD,2025-03-27T00:00:00,2013,-67.9
+1998,A,6,,UNCTAD,GF_FRN_FDI,434,USD,2025-03-27T00:00:00,2013,-127.894
+1999,A,6,,UNCTAD,GF_FRN_FDI,434,USD,2025-03-27T00:00:00,2013,-128.069
+2000,A,6,,UNCTAD,GF_FRN_FDI,434,USD,2025-03-27T00:00:00,2013,141.0
+2001,A,6,,UNCTAD,GF_FRN_FDI,434,USD,2025-03-27T00:00:00,2013,-133.0
+2002,A,6,,UNCTAD,GF_FRN_FDI,434,USD,2025-03-27T00:00:00,2013,145.0
+2003,A,6,,UNCTAD,GF_FRN_FDI,434,USD,2025-03-27T00:00:00,2013,143.0
+2004,A,6,,UNCTAD,GF_FRN_FDI,434,USD,2025-03-27T00:00:00,2013,357.0
+2005,A,6,,UNCTAD,GF_FRN_FDI,434,USD,2025-03-27T00:00:00,2013,1038.0
+2006,A,6,,UNCTAD,GF_FRN_FDI,434,USD,2025-03-27T00:00:00,2013,2064.0
+2007,A,6,,UNCTAD,GF_FRN_FDI,434,USD,2025-03-27T00:00:00,2013,3850.0
+2008,A,6,,UNCTAD,GF_FRN_FDI,434,USD,2025-03-27T00:00:00,2013,3180.0
+2009,A,6,,UNCTAD,GF_FRN_FDI,434,USD,2025-03-27T00:00:00,2013,3310.0
+2010,A,6,,UNCTAD,GF_FRN_FDI,434,USD,2025-03-27T00:00:00,2013,1909.0
+2012,A,6,,UNCTAD,GF_FRN_FDI,434,USD,2025-03-27T00:00:00,2013,1425.0
+2013,A,6,,UNCTAD,GF_FRN_FDI,434,USD,2025-03-27T00:00:00,2013,702.0

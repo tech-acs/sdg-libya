@@ -1,0 +1,18 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2019,A,0,ILO estimates based on national sources,SI_COV_BENFTS,434,None,None,PT,2025-03-15T00:00:00,2021,46.23
+2021,A,0,ILO estimates based on national sources,SI_COV_BENFTS,434,None,None,PT,2025-03-15T00:00:00,2021,66.14
+2019,A,0,ILO estimates based on national sources,SI_COV_BENFTS,434,F,None,PT,2025-03-15T00:00:00,2019,34.27
+2019,A,0,ILO estimates based on national sources,SI_COV_BENFTS,434,M,None,PT,2025-03-15T00:00:00,2019,50.54
+2021,A,0,ILO estimates based on national sources,SI_COV_CHLD,434,None,Y0T14,PT,2025-03-15T00:00:00,2021,55.31
+2019,A,0,ILO estimates based on national sources,SI_COV_DISAB,434,None,None,PT,2025-03-15T00:00:00,2020,74.42
+2020,A,0,ILO estimates based on national sources,SI_COV_DISAB,434,None,None,PT,2025-03-15T00:00:00,2020,84.26
+2000,A,0,ILO estimates based on national sources,SI_COV_PENSN,434,None,Y_GE65,PT,2025-03-15T00:00:00,2020,42.0
+2006,A,0,ILO estimates based on national sources,SI_COV_PENSN,434,None,Y_GE65,PT,2025-03-15T00:00:00,2020,43.3
+2020,A,0,ILO estimates based on national sources,SI_COV_PENSN,434,None,Y_GE65,PT,2025-03-15T00:00:00,2020,79.38
+2020,A,0,ILO estimates based on national sources,SI_COV_PENSN,434,F,Y_GE65,PT,2025-03-15T00:00:00,2020,40.01
+2020,A,0,ILO estimates based on national sources,SI_COV_PENSN,434,M,Y_GE65,PT,2025-03-15T00:00:00,2020,100.0
+2021,A,0,ILO estimates based on national sources,SI_COV_POOR,434,None,None,PT,2025-03-15T00:00:00,2021,100.0
+2022,A,0,ILO estimates based on national sources,SI_COV_UEMP,434,None,Y_GE15,PT,2025-03-15T00:00:00,2022,0.0
+2022,A,0,ILO estimates based on national sources,SI_COV_UEMP,434,F,Y_GE15,PT,2025-03-15T00:00:00,2022,0.0
+2022,A,0,ILO estimates based on national sources,SI_COV_UEMP,434,M,Y_GE15,PT,2025-03-15T00:00:00,2022,0.0
+2021,A,0,ILO estimates based on national sources,SI_COV_VULN,434,None,None,PT,2025-03-15T00:00:00,2021,40.12
